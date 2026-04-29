@@ -613,7 +613,7 @@ extension UIImage {
 Finally, you need to modify the `AppDelegate.swift` file of your main app target to handle the URLs opened by the share extension. Add the missing import and the following code to the `application(_:open:options:)` method:
 
 ```diff
-+ import CapawesomeTeamCapacitorShareTarget
++ import ShareTargetPlugin
 
 func application(_ app: UIApplication, open url: URL, options: [UIApplication.OpenURLOptionsKey: Any] = [:]) -> Bool {
 +    // Handle share target URLs
